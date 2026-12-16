@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./progress.Inh2yUYK.js";var r=document.querySelector(`[data-done-toggle]`);function i(e){r&&(r.setAttribute(`aria-pressed`,String(e)),r.textContent=e?`Bitirildi (geri al)`:`Bu konuyu bitirdim`,r.classList.toggle(`quiet`,e))}if(r){let a=r.dataset.doneToggle??``;i(e().has(a)),r.addEventListener(`click`,()=>{i(t(a)),n()})}n();

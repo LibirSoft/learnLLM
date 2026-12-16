@@ -1,0 +1,1 @@
+var e=[`Bugün`,`hava`,`çok`,`güzel`,`,`,`biraz`,`gezelim`,`mi`,`?`];export{e as t};

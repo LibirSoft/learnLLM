@@ -1,0 +1,1 @@
+var e=[`okula`,`işe`,`eve`,`denize`,`Ay’a`],t=[.4,.3,.15,.1,.05],n=t.map((e,n)=>Math.round(t.slice(0,n+1).reduce((e,t)=>e+t,0)*1e9)/1e9);function r(e,t=n){let r=t.findIndex(t=>e<t);return r<0?t.length-1:r}export{t as i,e as n,r,n as t};

@@ -1,0 +1,1 @@
+var e=[`güzel`,`sıcak`,`soğuk`,`masa`],t=[[1.2,.8],[.6,.9],[1,-.6],[-.8,-.4]],n=[{text:`Bugün hava çok …`,short:`hava`,h:[2,1]},{text:`Çay çok …`,short:`çay`,h:[-.5,2.5]},{text:`Dondurma çok …`,short:`dondurma`,h:[1.5,-1.5]}];function r(e,t){return e.reduce((e,n,r)=>e+n*t[r],0)}export{t as i,r as n,e as r,n as t};

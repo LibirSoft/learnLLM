@@ -1,0 +1,1 @@
+var e=`sheet-reset`;function t(t,n){let r=t.closest(`.sheet`);return r?.addEventListener(e,n),{destroy(){r?.removeEventListener(e,n)}}}export{e as n,t};
