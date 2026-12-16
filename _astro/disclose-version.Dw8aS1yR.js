@@ -1,1 +1,0 @@
-import{J as e}from"./client.CC2bdCX8.js";e(),typeof window<`u`&&((globalThis.__svelte??={}).v??=new Set).add(`5`);

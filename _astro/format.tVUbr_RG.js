@@ -1,1 +1,0 @@
-import{n as e}from"./math.DL5-lE_j.js";function t(t,n=2){let r=e(t,n);return r.includes(`,`)?r.replace(/0+$/,``).replace(/,$/,``):r}function n(e,n=2){return`(${e.map(e=>t(e,n)).join(`; `)})`}function r(e,n=2){return e<0?`(${t(e,n)})`:t(e,n)}export{t as n,n as r,r as t};
